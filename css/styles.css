@@ -406,6 +406,7 @@ body::before {
   border-radius: 12px;
 }
 .menu-card__title { font-size: 1.5rem; color: var(--on-dark); }
+.menu-card__note { margin: -8px 0 18px; font-size: .85rem; line-height: 1.5; color: var(--gold); opacity: .92; font-style: italic; }
 
 .menu-list { display: flex; flex-direction: column; gap: 16px; }
 .menu-item__top { display: flex; align-items: baseline; gap: 8px; }

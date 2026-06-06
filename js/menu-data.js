@@ -20,310 +20,601 @@
 
 const MENU_DATA = [
   {
-    id: "mezze",
-    icon: "🫓",
-    title: { de: "Vorspeisen & Mezze", en: "Starters & Mezze" },
+    id: "menus",
+    icon: "⭐",
+    title: { de: "Orient Menü's", en: "Orient Menus" },
     items: [
       {
-        name: { de: "Hummus", en: "Hummus" },
+        name: { de: "Drehspieß Menü", en: "Spit-Roast Menu" },
         desc: {
-          de: "Cremiges Kichererbsenpüree mit Tahini, frischem Zitronensaft und einem Spritzer Olivenöl – dazu warmes Fladenbrot.",
-          en: "Creamy chickpea purée with tahini, fresh lemon juice and a drizzle of olive oil – served with warm flatbread.",
+          de: "Drehspieß im Fladenbrot mit Pommes und einem 0,33 l Softdrink – unser Klassiker zum Sattwerden.",
+          en: "Spit-roasted döner in flatbread with fries and a 0.33 l soft drink – our hearty classic.",
         },
-        price: "5,90 €",
-        tags: ["vegetarisch", "vegan"],
-      },
-      {
-        name: { de: "Baba Ghanoush", en: "Baba Ghanoush" },
-        desc: {
-          de: "Rauchige Auberginencreme mit Tahini, Knoblauch und Granatapfelkernen – orientalisch verführerisch.",
-          en: "Smoky aubergine dip with tahini, garlic and pomegranate seeds – an Oriental seduction.",
-        },
-        price: "6,40 €",
-        tags: ["vegetarisch", "vegan"],
-      },
-      {
-        name: { de: "Falafel (5 Stück)", en: "Falafel (5 pieces)" },
-        desc: {
-          de: "Knusprig frittierte Kichererbsenbällchen mit frischen Kräutern und Sesam, goldbraun und innen herrlich saftig.",
-          en: "Crispy fried chickpea balls with fresh herbs and sesame, golden brown and wonderfully tender inside.",
-        },
-        price: "5,50 €",
-        tags: ["vegetarisch", "vegan"],
-      },
-      {
-        name: { de: "Gefüllte Weinblätter", en: "Stuffed Vine Leaves" },
-        desc: {
-          de: "Zart marinierte Weinblätter, gefüllt mit duftendem Reis, Kräutern und Pinienkernen – kalt serviert.",
-          en: "Tender marinated vine leaves filled with fragrant rice, herbs and pine nuts – served cold.",
-        },
-        price: "6,20 €",
-        tags: ["vegetarisch", "vegan"],
-      },
-      {
-        name: { de: "Orientalische Linsensuppe", en: "Oriental Lentil Soup" },
-        desc: {
-          de: "Samtige rote Linsensuppe mit Kreuzkümmel und einem Hauch Zitrone – wärmt Herz und Seele.",
-          en: "Velvety red lentil soup with cumin and a hint of lemon – warms heart and soul.",
-        },
-        price: "4,90 €",
-        tags: ["vegetarisch", "vegan"],
-      },
-    ],
-  },
-  {
-    id: "grill",
-    icon: "🔥",
-    title: { de: "Vom Grill", en: "From the Grill" },
-    items: [
-      {
-        name: { de: "Shish Kebab", en: "Shish Kebab" },
-        desc: {
-          de: "Saftige Lammspieße, mariniert in orientalischen Gewürzen, über offener Flamme gegrillt.",
-          en: "Juicy lamb skewers marinated in Oriental spices, grilled over an open flame.",
-        },
-        price: "13,90 €",
-        tags: ["scharf"],
-      },
-      {
-        name: { de: "Hähnchenspieß", en: "Chicken Skewer" },
-        desc: {
-          de: "Zarte Hähnchenfiletstücke in Joghurt-Knoblauch-Marinade, goldgelb gegrillt und herrlich aromatisch.",
-          en: "Tender chicken fillet pieces in a yoghurt-garlic marinade, grilled golden and wonderfully aromatic.",
-        },
-        price: "12,90 €",
+        price: "9,00 €",
         tags: [],
       },
       {
-        name: { de: "Lammkotelett", en: "Lamb Chops" },
+        name: { de: "Yufka Menü", en: "Yufka Menu" },
         desc: {
-          de: "Drei rosa gegrillte Lammkoteletts mit Rosmarin und Knoblauch – ein Fest für Genießer.",
-          en: "Three pink-grilled lamb chops with rosemary and garlic – a feast for connoisseurs.",
+          de: "Yufka Drehspieß mit Pommes und einem 0,33 l Softdrink – herzhaft eingerollt und komplett.",
+          en: "Yufka döner wrap with fries and a 0.33 l soft drink – savoury and complete.",
         },
-        price: "16,90 €",
-        tags: [],
-      },
-      {
-        name: { de: "Gemischte Grillplatte", en: "Mixed Grill Platter" },
-        desc: {
-          de: "Eine großzügige Auswahl von Lamm, Hähnchen und Hackspieß mit Reis und Salat – ideal zum Teilen.",
-          en: "A generous selection of lamb, chicken and minced-meat skewer with rice and salad – perfect for sharing.",
-        },
-        price: "21,90 €",
+        price: "10,00 €",
         tags: [],
       },
     ],
   },
   {
-    id: "wraps",
-    icon: "🌯",
-    title: { de: "Wraps & Sandwiches", en: "Wraps & Sandwiches" },
-    items: [
-      {
-        name: { de: "Shawarma-Wrap", en: "Shawarma Wrap" },
-        desc: {
-          de: "Hauchzart geschnittenes Fleisch vom Drehspieß mit Tahini, Gurken und Tomaten im warmen Fladenbrot.",
-          en: "Thinly sliced spit-roasted meat with tahini, cucumber and tomato in warm flatbread.",
-        },
-        price: "8,90 €",
-        tags: [],
-      },
-      {
-        name: { de: "Falafel-Wrap", en: "Falafel Wrap" },
-        desc: {
-          de: "Knusprige Falafel mit Hummus, Salat und cremiger Sesamsauce – rein pflanzlich und voller Geschmack.",
-          en: "Crispy falafel with hummus, salad and creamy sesame sauce – fully plant-based and full of flavour.",
-        },
-        price: "7,90 €",
-        tags: ["vegetarisch", "vegan"],
-      },
-      {
-        name: { de: "Dürüm", en: "Dürüm" },
-        desc: {
-          de: "Dünn gerolltes Yufka-Brot, gefüllt mit zartem Grillfleisch, frischem Salat und würziger Sauce.",
-          en: "Thinly rolled yufka bread filled with tender grilled meat, fresh salad and savoury sauce.",
-        },
-        price: "9,40 €",
-        tags: [],
-      },
-    ],
-  },
-  {
-    id: "plates",
-    icon: "🍽️",
-    title: { de: "Teller-Gerichte", en: "Plates" },
-    items: [
-      {
-        name: { de: "Shawarma-Teller mit Reis", en: "Shawarma Plate with Rice" },
-        desc: {
-          de: "Großzügige Portion Shawarma auf duftendem Safranreis, dazu Salat und hausgemachte Sauce.",
-          en: "Generous portion of shawarma on fragrant saffron rice, with salad and homemade sauce.",
-        },
-        price: "13,40 €",
-        tags: [],
-      },
-      {
-        name: { de: "Gemischter Grillteller", en: "Mixed Grill Plate" },
-        desc: {
-          de: "Lamm, Hähnchen und Köfte mit Reis, gegrilltem Gemüse und Fladenbrot – satt und glücklich.",
-          en: "Lamb, chicken and köfte with rice, grilled vegetables and flatbread – hearty and satisfying.",
-        },
-        price: "18,90 €",
-        tags: [],
-      },
-      {
-        name: { de: "Vegetarischer Teller", en: "Vegetarian Plate" },
-        desc: {
-          de: "Falafel, Hummus, Baba Ghanoush, gefüllte Weinblätter und Salat – ein buntes Mezze-Erlebnis.",
-          en: "Falafel, hummus, baba ghanoush, stuffed vine leaves and salad – a colourful mezze experience.",
-        },
-        price: "12,90 €",
-        tags: ["vegetarisch"],
-      },
-    ],
-  },
-  {
-    id: "sides",
+    id: "drehspiess",
     icon: "🥙",
-    title: { de: "Beilagen", en: "Sides" },
+    title: { de: "Drehspieß", en: "Spit-Roast (Döner)" },
+    note: {
+      de: "Hackfleischspieß nach Döner-Kebap-Art gewürzt.",
+      en: "Minced-meat spit, seasoned döner-kebab style.",
+    },
     items: [
       {
-        name: { de: "Safranreis", en: "Saffron Rice" },
+        name: { de: "01 · Drehspieß im Fladenbrot", en: "01 · Döner in Flatbread" },
         desc: {
-          de: "Lockerer Basmatireis, fein parfümiert mit Safran.",
-          en: "Fluffy basmati rice, delicately scented with saffron.",
+          de: "Saftiges Drehspießfleisch mit frischem Salat und Soße im warmen Fladenbrot.",
+          en: "Juicy spit-roasted meat with fresh salad and sauce in warm flatbread.",
         },
-        price: "3,50 €",
-        tags: ["vegetarisch", "vegan"],
+        price: "6,00 €",
+        tags: [],
       },
       {
-        name: { de: "Pommes Frites", en: "French Fries" },
+        name: { de: "02 · Drehspieß Spezial mit Weichkäse", en: "02 · Döner Special with Soft Cheese" },
         desc: {
-          de: "Goldgelb und knusprig, mit einer Prise Sumach.",
-          en: "Golden and crispy, with a pinch of sumac.",
-        },
-        price: "3,90 €",
-        tags: ["vegetarisch", "vegan"],
-      },
-      {
-        name: { de: "Fladenbrot", en: "Flatbread" },
-        desc: {
-          de: "Frisch gebackenes, warmes Fladenbrot mit Sesam.",
-          en: "Freshly baked, warm flatbread with sesame.",
-        },
-        price: "2,50 €",
-        tags: ["vegetarisch", "vegan"],
-      },
-      {
-        name: { de: "Knoblauch- / Joghurtsauce", en: "Garlic / Yoghurt Sauce" },
-        desc: {
-          de: "Cremige hausgemachte Sauce – mild und aromatisch.",
-          en: "Creamy homemade sauce – mild and aromatic.",
-        },
-        price: "1,50 €",
-        tags: ["vegetarisch"],
-      },
-    ],
-  },
-  {
-    id: "salads",
-    icon: "🥗",
-    title: { de: "Salate", en: "Salads" },
-    items: [
-      {
-        name: { de: "Tabouleh", en: "Tabbouleh" },
-        desc: {
-          de: "Erfrischender Petersiliensalat mit Bulgur, Tomaten, Minze und Zitrone.",
-          en: "Refreshing parsley salad with bulgur, tomatoes, mint and lemon.",
+          de: "Unser Drehspieß im Fladenbrot, verfeinert mit cremigem Weichkäse.",
+          en: "Our döner in flatbread, refined with creamy soft cheese.",
         },
         price: "6,50 €",
-        tags: ["vegetarisch", "vegan"],
+        tags: [],
       },
       {
-        name: { de: "Hirtensalat", en: "Shepherd's Salad" },
+        name: { de: "03 · Yufka Drehspieß", en: "03 · Yufka Döner" },
         desc: {
-          de: "Knackige Gurken, Tomaten und Zwiebeln mit Schafskäse und Olivenöl.",
-          en: "Crisp cucumber, tomato and onion with sheep's cheese and olive oil.",
+          de: "Drehspießfleisch mit Salat und Soße in dünnem Yufka-Brot gerollt.",
+          en: "Spit-roasted meat with salad and sauce rolled in thin yufka bread.",
         },
-        price: "6,90 €",
+        price: "7,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "04 · Yufka Spezial mit Weichkäse", en: "04 · Yufka Special with Soft Cheese" },
+        desc: {
+          de: "Yufka Drehspieß mit einer extra Portion cremigem Weichkäse.",
+          en: "Yufka döner with an extra portion of creamy soft cheese.",
+        },
+        price: "7,50 €",
+        tags: [],
+      },
+      {
+        name: { de: "05 · Fladenbrot frisch gebacken", en: "05 · Freshly Baked Flatbread" },
+        desc: {
+          de: "Täglich frisch gebackenes, warmes Fladenbrot.",
+          en: "Warm flatbread, freshly baked every day.",
+        },
+        price: "2,00 €",
         tags: ["vegetarisch"],
       },
       {
-        name: { de: "Fattoush", en: "Fattoush" },
+        name: { de: "06 · Veggie im Fladenbrot mit Weichkäse", en: "06 · Veggie in Flatbread with Soft Cheese" },
         desc: {
-          de: "Bunter Salat mit knusprigem Fladenbrot, Sumach und einem zitronigen Dressing.",
-          en: "Colourful salad with crispy flatbread, sumac and a lemony dressing.",
+          de: "Fladenbrot mit frischem Salat, Soße und cremigem Weichkäse – ganz ohne Fleisch.",
+          en: "Flatbread with fresh salad, sauce and creamy soft cheese – completely meat-free.",
         },
-        price: "7,20 €",
+        price: "5,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "07 · Yufka Veggie mit Weichkäse", en: "07 · Yufka Veggie with Soft Cheese" },
+        desc: {
+          de: "Yufka-Brot mit Salat, Soße und Weichkäse – vegetarisch eingerollt.",
+          en: "Yufka bread with salad, sauce and soft cheese – rolled up vegetarian.",
+        },
+        price: "6,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "09 · Drehspieß Teller mit Pommes und Salat", en: "09 · Döner Plate with Fries and Salad" },
+        desc: {
+          de: "Großzügige Portion Drehspießfleisch mit knusprigen Pommes und frischem Salat.",
+          en: "Generous portion of spit-roasted meat with crispy fries and fresh salad.",
+        },
+        price: "9,50 €",
+        tags: [],
+      },
+      {
+        name: { de: "10 · Drehspieß Box", en: "10 · Döner Box" },
+        desc: {
+          de: "Drehspießfleisch mit Pommes in der praktischen Box – ideal für unterwegs.",
+          en: "Spit-roasted meat with fries in a handy box – perfect on the go.",
+        },
+        price: "6,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "11 · Falafel im Brot mit Salat und Soße", en: "11 · Falafel in Bread with Salad and Sauce" },
+        desc: {
+          de: "Knusprige Kichererbsenbällchen mit frischem Salat und Soße im Fladenbrot.",
+          en: "Crispy chickpea balls with fresh salad and sauce in flatbread.",
+        },
+        price: "6,00 €",
         tags: ["vegetarisch", "vegan"],
+      },
+      {
+        name: { de: "12 · Falafel im Yufka mit Salat und Soße", en: "12 · Falafel in Yufka with Salad and Sauce" },
+        desc: {
+          de: "Falafel mit Salat und Soße in dünnem Yufka-Brot gerollt.",
+          en: "Falafel with salad and sauce rolled in thin yufka bread.",
+        },
+        price: "7,00 €",
+        tags: ["vegetarisch", "vegan"],
+      },
+      {
+        name: { de: "13 · Falafel Teller mit Salat und Soße", en: "13 · Falafel Plate with Salad and Sauce" },
+        desc: {
+          de: "Großzügige Portion Falafel mit frischem Salat und Soße.",
+          en: "Generous portion of falafel with fresh salad and sauce.",
+        },
+        price: "9,50 €",
+        tags: ["vegetarisch", "vegan"],
+      },
+      {
+        name: { de: "14 · Big Drehspieß mit ganzem Fladenbrot", en: "14 · Big Döner with Whole Flatbread" },
+        desc: {
+          de: "Extragroße Portion Drehspießfleisch im ganzen Fladenbrot – für den großen Hunger.",
+          en: "Extra-large portion of spit-roasted meat in a whole flatbread – for a big appetite.",
+        },
+        price: "10,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "15 · Drehspieß klein im Fladenbrot", en: "15 · Small Döner in Flatbread" },
+        desc: {
+          de: "Die kleinere Portion unseres Drehspießes im Fladenbrot.",
+          en: "The smaller portion of our döner in flatbread.",
+        },
+        price: "5,00 €",
+        tags: [],
+      },
+    ],
+  },
+  {
+    id: "lahmacun",
+    icon: "🫓",
+    title: { de: "Lahmacun", en: "Lahmacun" },
+    items: [
+      {
+        name: { de: "16 · Lahmacun mit Salat und Soße", en: "16 · Lahmacun with Salad and Sauce" },
+        desc: {
+          de: "Dünn ausgerollter Teigfladen mit würziger Auflage, frischem Salat und Soße.",
+          en: "Thinly rolled dough flatbread with a spicy topping, fresh salad and sauce.",
+        },
+        price: "6,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "17 · Lahmacun Spezial mit Drehspießfleisch", en: "17 · Lahmacun Special with Spit-Roast Meat" },
+        desc: {
+          de: "Lahmacun verfeinert mit saftigem Drehspießfleisch, Salat und Soße.",
+          en: "Lahmacun refined with juicy spit-roasted meat, salad and sauce.",
+        },
+        price: "7,50 €",
+        tags: [],
+      },
+    ],
+  },
+  {
+    id: "seele",
+    icon: "🥖",
+    title: { de: "Seele", en: "Seele (Stuffed Loaf)" },
+    note: {
+      de: "Jede weitere Zutat: 0,50 €",
+      en: "Each additional topping: €0.50",
+    },
+    items: [
+      {
+        name: { de: "20 · Seele mit Käse", en: "20 · Seele with Cheese" },
+        desc: {
+          de: "Knuspriges Seelenbrot, überbacken mit Käse.",
+          en: "Crispy seele loaf baked with cheese.",
+        },
+        price: "7,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "21 · Seele mit Spinat und Käse", en: "21 · Seele with Spinach and Cheese" },
+        desc: {
+          de: "Seelenbrot mit Blattspinat und geschmolzenem Käse.",
+          en: "Seele loaf with leaf spinach and melted cheese.",
+        },
+        price: "8,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "22 · Seele mit Salami", en: "22 · Seele with Salami" },
+        desc: {
+          de: "Seelenbrot mit würziger Salami und Käse überbacken.",
+          en: "Seele loaf baked with spicy salami and cheese.",
+        },
+        price: "8,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "23 · Seele mit Schinken", en: "23 · Seele with Ham" },
+        desc: {
+          de: "Seelenbrot mit herzhaftem Schinken und Käse.",
+          en: "Seele loaf with hearty ham and cheese.",
+        },
+        price: "8,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "24 · Seele mit Pilzen", en: "24 · Seele with Mushrooms" },
+        desc: {
+          de: "Seelenbrot mit frischen Pilzen und geschmolzenem Käse.",
+          en: "Seele loaf with fresh mushrooms and melted cheese.",
+        },
+        price: "8,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "25 · Seele Spezial mit Drehspießfleisch", en: "25 · Seele Special with Spit-Roast Meat" },
+        desc: {
+          de: "Seelenbrot mit saftigem Drehspießfleisch und Käse überbacken.",
+          en: "Seele loaf baked with juicy spit-roasted meat and cheese.",
+        },
+        price: "9,00 €",
+        tags: [],
+      },
+    ],
+  },
+  {
+    id: "pide",
+    icon: "🛶",
+    title: { de: "Pide", en: "Pide" },
+    items: [
+      {
+        name: { de: "30 · Pide mit Käse", en: "30 · Pide with Cheese" },
+        desc: {
+          de: "Schiffchenförmiges Fladenbrot, frisch gebacken und mit Käse gefüllt.",
+          en: "Boat-shaped flatbread, freshly baked and filled with cheese.",
+        },
+        price: "7,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "31 · Pide mit Hackfleisch", en: "31 · Pide with Minced Meat" },
+        desc: {
+          de: "Frische Pide mit würzig gebratenem Hackfleisch.",
+          en: "Fresh pide with savoury minced meat.",
+        },
+        price: "8,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "32 · Pide mit Spinat und Käse", en: "32 · Pide with Spinach and Cheese" },
+        desc: {
+          de: "Pide gefüllt mit Blattspinat und geschmolzenem Käse.",
+          en: "Pide filled with leaf spinach and melted cheese.",
+        },
+        price: "8,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "33 · Pide mit Hackfleisch und Käse", en: "33 · Pide with Minced Meat and Cheese" },
+        desc: {
+          de: "Pide mit würzigem Hackfleisch und einer Schicht Käse.",
+          en: "Pide with savoury minced meat and a layer of cheese.",
+        },
+        price: "8,50 €",
+        tags: [],
+      },
+      {
+        name: { de: "34 · Pide mit Drehspießfleisch, Spinat und Käse", en: "34 · Pide with Spit-Roast Meat, Spinach and Cheese" },
+        desc: {
+          de: "Reichhaltige Pide mit Drehspießfleisch, Blattspinat und Käse.",
+          en: "Rich pide with spit-roasted meat, leaf spinach and cheese.",
+        },
+        price: "9,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "35 · Pide mit Sucuk", en: "35 · Pide with Sucuk" },
+        desc: {
+          de: "Pide mit würziger türkischer Knoblauchwurst und Käse.",
+          en: "Pide with spicy Turkish garlic sausage and cheese.",
+        },
+        price: "9,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "36 · Pide mit Drehspießfleisch", en: "36 · Pide with Spit-Roast Meat" },
+        desc: {
+          de: "Frisch gebackene Pide mit saftigem Drehspießfleisch.",
+          en: "Freshly baked pide with juicy spit-roasted meat.",
+        },
+        price: "9,00 €",
+        tags: [],
+      },
+    ],
+  },
+  {
+    id: "pizza",
+    icon: "🍕",
+    title: { de: "Pizza", en: "Pizza" },
+    note: {
+      de: "Alle Pizzen mit Tomatensauce und Käse · jede weitere Zutat: 0,50 €",
+      en: "All pizzas with tomato sauce and cheese · each additional topping: €0.50",
+    },
+    items: [
+      {
+        name: { de: "40 · Pizza Margherita", en: "40 · Pizza Margherita" },
+        desc: {
+          de: "Klassisch mit Tomatensauce und Käse.",
+          en: "Classic with tomato sauce and cheese.",
+        },
+        price: "7,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "41 · Pizza Mozzarella", en: "41 · Pizza Mozzarella" },
+        desc: {
+          de: "Mit cremiger Mozzarella verfeinert.",
+          en: "Refined with creamy mozzarella.",
+        },
+        price: "8,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "42 · Pizza Paprika", en: "42 · Pizza Paprika" },
+        desc: {
+          de: "Mit frischer Paprika belegt.",
+          en: "Topped with fresh bell pepper.",
+        },
+        price: "8,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "43 · Pizza Peperoni", en: "43 · Pizza Peperoni" },
+        desc: {
+          de: "Mit feurigen Peperoni für die scharfe Note.",
+          en: "With fiery hot peppers for a spicy kick.",
+        },
+        price: "7,00 €",
+        tags: ["vegetarisch", "scharf"],
+      },
+      {
+        name: { de: "44 · Pizza Oliven mit Zwiebeln", en: "44 · Pizza Olives with Onions" },
+        desc: {
+          de: "Mit Oliven und Zwiebeln.",
+          en: "With olives and onions.",
+        },
+        price: "8,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "45 · Pizza Salami", en: "45 · Pizza Salami" },
+        desc: {
+          de: "Mit würziger Salami.",
+          en: "With spicy salami.",
+        },
+        price: "8,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "46 · Pizza Funghi mit Pilzen", en: "46 · Pizza Funghi with Mushrooms" },
+        desc: {
+          de: "Mit frischen Champignons.",
+          en: "With fresh mushrooms.",
+        },
+        price: "8,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "47 · Pizza Prosciutto mit Schinken", en: "47 · Pizza Prosciutto with Ham" },
+        desc: {
+          de: "Mit herzhaftem Schinken.",
+          en: "With hearty ham.",
+        },
+        price: "8,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "48 · Pizza Tonno mit Thunfisch und Zwiebeln", en: "48 · Pizza Tonno with Tuna and Onions" },
+        desc: {
+          de: "Mit Thunfisch und Zwiebeln.",
+          en: "With tuna and onions.",
+        },
+        price: "9,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "49 · Pizza Drehspieß mit Drehspießfleisch", en: "49 · Pizza Döner with Spit-Roast Meat" },
+        desc: {
+          de: "Mit saftigem Drehspießfleisch.",
+          en: "With juicy spit-roasted meat.",
+        },
+        price: "9,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "50 · Pizza Quattro Gusti mit Schinken und Salami", en: "50 · Pizza Quattro Gusti with Ham and Salami" },
+        desc: {
+          de: "Mit Schinken und Salami.",
+          en: "With ham and salami.",
+        },
+        price: "8,50 €",
+        tags: [],
+      },
+      {
+        name: { de: "51 · Pizza Romana mit Pilzen und Schinken", en: "51 · Pizza Romana with Mushrooms and Ham" },
+        desc: {
+          de: "Mit Pilzen und Schinken.",
+          en: "With mushrooms and ham.",
+        },
+        price: "8,50 €",
+        tags: [],
+      },
+      {
+        name: { de: "52 · Pizza Sophia Loren mit Schinken und Ei", en: "52 · Pizza Sophia Loren with Ham and Egg" },
+        desc: {
+          de: "Mit Schinken und Ei.",
+          en: "With ham and egg.",
+        },
+        price: "8,50 €",
+        tags: [],
+      },
+      {
+        name: { de: "53 · Pizza Sucuk mit türk. Knoblauchwurst", en: "53 · Pizza Sucuk with Turkish Garlic Sausage" },
+        desc: {
+          de: "Mit würziger türkischer Knoblauchwurst.",
+          en: "With spicy Turkish garlic sausage.",
+        },
+        price: "9,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "54 · Pizza Hawaii mit Schinken und Ananas", en: "54 · Pizza Hawaii with Ham and Pineapple" },
+        desc: {
+          de: "Mit Schinken und Ananas.",
+          en: "With ham and pineapple.",
+        },
+        price: "8,50 €",
+        tags: [],
+      },
+      {
+        name: { de: "55 · Pizza Chipolla mit Schinken, Salami und Pilzen", en: "55 · Pizza Chipolla with Ham, Salami and Mushrooms" },
+        desc: {
+          de: "Mit Schinken, Salami und Pilzen.",
+          en: "With ham, salami and mushrooms.",
+        },
+        price: "9,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "56 · Pizza Vegetarisch", en: "56 · Pizza Vegetarian" },
+        desc: {
+          de: "Mit Paprika, Artischocken, Peperoni und Oliven.",
+          en: "With bell pepper, artichokes, hot peppers and olives.",
+        },
+        price: "9,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "57 · Pizza 4 Jahreszeiten", en: "57 · Pizza Four Seasons" },
+        desc: {
+          de: "Mit Artischocken, Schinken, Salami und Pilzen.",
+          en: "With artichokes, ham, salami and mushrooms.",
+        },
+        price: "9,50 €",
+        tags: [],
+      },
+      {
+        name: { de: "58 · Pizza Spezial", en: "58 · Pizza Special" },
+        desc: {
+          de: "Mit Schinken, Salami, Pilzen, Peperoni und Zwiebeln.",
+          en: "With ham, salami, mushrooms, hot peppers and onions.",
+        },
+        price: "9,50 €",
+        tags: [],
+      },
+      {
+        name: { de: "59 · Pizza Orient", en: "59 · Pizza Orient" },
+        desc: {
+          de: "Unsere Hauspizza mit Sucuk, Pilzen, Paprika, Peperoni und Zwiebeln.",
+          en: "Our signature pizza with sucuk, mushrooms, bell pepper, hot peppers and onions.",
+        },
+        price: "10,00 €",
+        tags: ["scharf"],
+      },
+    ],
+  },
+  {
+    id: "snacks",
+    icon: "🍟",
+    title: { de: "Snack & Salat", en: "Snacks & Salad" },
+    items: [
+      {
+        name: { de: "Pommes klein", en: "Fries (small)" },
+        desc: {
+          de: "Knusprige Pommes mit Ketchup oder Mayo.",
+          en: "Crispy fries with ketchup or mayo.",
+        },
+        price: "3,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "Pommes groß", en: "Fries (large)" },
+        desc: {
+          de: "Große Portion knuspriger Pommes mit Ketchup oder Mayo.",
+          en: "Large portion of crispy fries with ketchup or mayo.",
+        },
+        price: "4,00 €",
+        tags: ["vegetarisch"],
+      },
+      {
+        name: { de: "Gemischter Salat", en: "Mixed Salad" },
+        desc: {
+          de: "Frischer gemischter Salat mit hausgemachtem Dressing.",
+          en: "Fresh mixed salad with homemade dressing.",
+        },
+        price: "4,00 €",
+        tags: ["vegetarisch"],
       },
     ],
   },
   {
     id: "drinks",
-    icon: "🫖",
+    icon: "🥤",
     title: { de: "Getränke", en: "Drinks" },
     items: [
+      {
+        name: { de: "Coca Cola, Fanta, Sprite", en: "Coca Cola, Fanta, Sprite" },
+        desc: {
+          de: "Eisgekühlt, zzgl. Pfand.",
+          en: "Ice cold, plus deposit.",
+        },
+        price: "2,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "Red Bull", en: "Red Bull" },
+        desc: {
+          de: "Der Energy-Drink, eisgekühlt.",
+          en: "The energy drink, ice cold.",
+        },
+        price: "3,00 €",
+        tags: [],
+      },
+      {
+        name: { de: "Tetra Pack", en: "Tetra Pack" },
+        desc: {
+          de: "Saft im praktischen Tetra Pack.",
+          en: "Juice in a handy tetra pack.",
+        },
+        price: "1,50 €",
+        tags: [],
+      },
       {
         name: { de: "Ayran", en: "Ayran" },
         desc: {
           de: "Erfrischendes Joghurtgetränk, leicht gesalzen.",
           en: "Refreshing yoghurt drink, lightly salted.",
         },
-        price: "2,50 €",
+        price: "1,50 €",
         tags: ["vegetarisch"],
       },
       {
-        name: { de: "Softdrinks", en: "Soft Drinks" },
+        name: { de: "Mineralwasser", en: "Mineral Water" },
         desc: {
-          de: "Cola, Fanta, Sprite & Co. – 0,33 l, eisgekühlt.",
-          en: "Cola, Fanta, Sprite & co. – 0.33 l, ice cold.",
+          de: "Erfrischendes Mineralwasser.",
+          en: "Refreshing mineral water.",
         },
-        price: "2,90 €",
+        price: "2,00 €",
         tags: ["vegetarisch", "vegan"],
-      },
-      {
-        name: { de: "Orientalischer Tee", en: "Oriental Tea" },
-        desc: {
-          de: "Schwarzer Tee mit Minze und Kardamom, traditionell serviert.",
-          en: "Black tea with mint and cardamom, traditionally served.",
-        },
-        price: "2,40 €",
-        tags: ["vegetarisch", "vegan"],
-      },
-    ],
-  },
-  {
-    id: "desserts",
-    icon: "🍮",
-    title: { de: "Desserts", en: "Desserts" },
-    items: [
-      {
-        name: { de: "Baklava (3 Stück)", en: "Baklava (3 pieces)" },
-        desc: {
-          de: "Knuspriger Blätterteig mit Pistazien und Walnüssen, getränkt in goldenem Honigsirup.",
-          en: "Crispy filo pastry with pistachios and walnuts, soaked in golden honey syrup.",
-        },
-        price: "5,50 €",
-        tags: ["vegetarisch"],
-      },
-      {
-        name: { de: "Künefe", en: "Künefe" },
-        desc: {
-          de: "Warmer Engelshaarteig mit geschmolzenem Käse und Sirup, bestreut mit Pistazien.",
-          en: "Warm kadayıf pastry with melted cheese and syrup, sprinkled with pistachios.",
-        },
-        price: "6,90 €",
-        tags: ["vegetarisch"],
-      },
-      {
-        name: { de: "Milchpudding (Muhallebi)", en: "Milk Pudding (Muhallebi)" },
-        desc: {
-          de: "Zarter Milchpudding mit Rosenwasser und einem Hauch Zimt.",
-          en: "Delicate milk pudding with rose water and a hint of cinnamon.",
-        },
-        price: "4,50 €",
-        tags: ["vegetarisch"],
       },
     ],
   },

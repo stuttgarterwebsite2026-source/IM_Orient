@@ -95,6 +95,9 @@
       html += '<span class="menu-card__icon" aria-hidden="true">' + cat.icon + "</span>";
       html += '<h3 class="menu-card__title">' + escapeHtml(cat.title[lang]) + "</h3>";
       html += "</header>";
+      if (cat.note && cat.note[lang]) {
+        html += '<p class="menu-card__note">' + escapeHtml(cat.note[lang]) + "</p>";
+      }
       html += '<ul class="menu-list">';
 
       cat.items.forEach(function (item) {

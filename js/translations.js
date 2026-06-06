@@ -22,15 +22,15 @@ const TRANSLATIONS = {
     "hero.tagline": "Orientalische & nahöstliche Küche",
     "hero.title": "Willkommen bei IM ORIENT",
     "hero.subtitle":
-      "Frisch zubereitet, mit Liebe gewürzt – authentische orientalische Spezialitäten vom Grill, knusprige Falafel und süße Baklava. Zum Mitnehmen oder bequem nach Hause geliefert.",
+      "Frisch zubereitet, mit Liebe gewürzt – saftiger Drehspieß nach Döner-Kebap-Art, knusprige Falafel, ofenfrische Pide & Lahmacun und Pizza. Zum Mitnehmen oder bequem nach Hause geliefert.",
     "hero.btnCall": "Anrufen & Bestellen",
     "hero.btnRoute": "Route",
     "hero.scroll": "Menü entdecken",
 
     // --- Menü ---
     "menu.kicker": "Unsere Karte",
-    "menu.title": "Beispiel-Menükarte",
-    "menu.note": "Beispielkarte – finale Preise und Gerichte folgen.",
+    "menu.title": "Unsere Speisekarte",
+    "menu.note": "Alles auch zum Mitnehmen · Vorbestellung möglich · Täglich frisch.",
     "tag.vegetarisch": "vegetarisch",
     "tag.vegan": "vegan",
     "tag.scharf": "scharf",
@@ -102,15 +102,15 @@ const TRANSLATIONS = {
     "hero.tagline": "Oriental & Middle Eastern Cuisine",
     "hero.title": "Welcome to IM ORIENT",
     "hero.subtitle":
-      "Freshly prepared and seasoned with love – authentic Oriental grill specialities, crispy falafel and sweet baklava. Take it away or have it delivered to your door.",
+      "Freshly prepared and seasoned with love – juicy spit-roasted döner kebab, crispy falafel, oven-fresh pide & lahmacun and pizza. Take it away or have it delivered to your door.",
     "hero.btnCall": "Call & Order",
     "hero.btnRoute": "Directions",
     "hero.scroll": "Discover the menu",
 
     // --- Menu ---
     "menu.kicker": "Our Menu",
-    "menu.title": "Sample Menu",
-    "menu.note": "Sample menu – final prices and dishes to follow.",
+    "menu.title": "Our Menu",
+    "menu.note": "Everything also to take away · Pre-orders welcome · Freshly made every day.",
     "tag.vegetarisch": "vegetarian",
     "tag.vegan": "vegan",
     "tag.scharf": "spicy",
